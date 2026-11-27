@@ -13,6 +13,6 @@
 ## Numero de lista: 30
 ## Prediccion del precio de un automovil
 ## RESULTADO DE TERMINAL
-![alt text](image-2.png)
+![alt text](image-1.png)
 ## GRAFICA RESULTADO DE PREDICCION
 ![alt text](image.png)
